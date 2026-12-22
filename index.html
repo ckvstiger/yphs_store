@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FINLAB 鰭感造物｜3D列印可動海洋吊飾選物店</title>
+  <meta name="description" content="FINLAB 鰭感造物專售 3D 列印可動鯊魚鑰匙圈與手機掛繩吊飾，採用環保 PLA 材質一體成形，5 款人氣配色現貨供應，滿額免運。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="container announcement-inner">
+      <span id="announcementText">🎉 歡慶開幕｜全館滿 NT$499 免運・任選 3 件現折 NT$50・輸入折扣碼 <strong>WELCOME30</strong> 再折 NT$30</span>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandHomeLink">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" width="28" height="28">
+            <path d="M5 18C9 10 18 7 27 11C23 14 21 17 22 22C16 21 11 22 5 18Z" fill="currentColor"/>
+            <path d="M9 19L4 25L12 22" fill="currentColor" opacity="0.65"/>
+            <circle cx="20.5" cy="13.5" r="1.6" fill="#FAF9F6"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong id="headerBrandName">FINLAB 鰭感造物</strong>
+          <small>3D Printed Marine Charms</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="storeNav" aria-label="主導覽">
+        <a href="#products">精選 5 款</a>
+        <a href="#bundle">全套優惠</a>
+        <a href="#features">工藝特色</a>
+        <a href="#reviews">買家實評</a>
+        <a href="#faq">購買須知</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openTrackOrderBtn" title="查詢訂單">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span class="btn-label">查訂單</span>
+        </button>
+
+        <button type="button" class="icon-btn admin-switch-btn" id="toggleViewBtn" title="切換賣家後台">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span class="btn-label" id="toggleViewLabel">賣家後台</span>
+        </button>
+
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="開啟購物車">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-text">購物車</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== STOREFRONT VIEW ==================== -->
+  <main id="storefrontView">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="pulse-dot"></span>
+            台灣現貨直出・5 款人氣配色一次看
+          </div>
+          <h1>把療癒游進日常，<br /><span>3D 列印可動小鯊魚吊飾</span></h1>
+          <p class="hero-lead">
+            採用環保植物性 PLA 材質一體成形列印，三段式可動關節隨手一晃就自在擺尾。精選 5 款飽和與絲綢質感配色，提供「白色旋轉扣環」與「銀絲編織吊繩」兩大款式，無論掛鑰匙、背包或手機都超吸睛。
+          </p>
+          <div class="hero-cta-row">
+            <a href="#products" class="btn btn-primary btn-lg">立即挑選 5 款商品</a>
+            <a href="#bundle" class="btn btn-outline btn-lg">5 色全套組現省 NT$146</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>5 款</strong>
+              <span>精選色系與配件</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>PLA</strong>
+              <span>環保無毒一體列印</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>48h</strong>
+              <span>台灣現貨快速出貨</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="assets/images/product-collection.jpg" alt="5款3D列印可動鯊魚鑰匙圈與手機吊飾全系列實拍" />
+            <div class="hero-floating-card top-card">
+              <span class="swatch-row">
+                <i style="background:#0066CC"></i>
+                <i style="background:#A6ACB5"></i>
+                <i style="background:#FFD016"></i>
+                <i style="background:#D93829"></i>
+                <i style="background:#8CCCEB"></i>
+              </span>
+              <div>
+                <strong>全系列實品拍攝</strong>
+                <small>零修圖色差・細緻層紋質感</small>
+              </div>
+            </div>
+            <div class="hero-floating-card bottom-card">
+              <strong>任選 3 件折 NT$50</strong>
+              <small>滿 NT$499 自動享免運</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">🚚</span>
+          <div>
+            <strong>滿 NT$499 全台免運</strong>
+            <p>支援 7-11、全家店到店與宅配</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">✨</span>
+          <div>
+            <strong>一體成形可動關節</strong>
+            <p>免組裝、關節靈活不卡頓</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🎁</span>
+          <div>
+            <strong>送禮自用皆適宜</strong>
+            <p>獨立防撞袋包裝、多件再享折扣</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">💳</span>
+          <div>
+            <strong>多元安心付款</strong>
+            <p>LINE Pay、信用卡、轉帳、貨到付款</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Catalog Section -->
+    <section class="section catalog-section" id="products">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">OUR COLLECTION</span>
+            <h2 class="section-title">精選 5 款可動吊飾</h2>
+            <p class="section-subtitle">依使用情境挑選「白色扣環鑰匙圈」或「銀絲手機吊繩」，點擊商品可檢視詳細規格與實拍。</p>
+          </div>
+          <div class="catalog-search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="searchInput" placeholder="搜尋顏色、款式（例：絲綢銀、吊繩）" aria-label="搜尋商品" />
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="商品分類篩選">
+            <button type="button" class="filter-pill active" data-category="all">全部商品 (5)</button>
+            <button type="button" class="filter-pill" data-category="keychain">🔑 白色扣環鑰匙圈 (3)</button>
+            <button type="button" class="filter-pill" data-category="strap">📱 銀絲手機吊繩 (2)</button>
+          </div>
+
+          <div class="sort-control">
+            <label for="sortSelect">排序：</label>
+            <select id="sortSelect">
+              <option value="featured">推薦排序</option>
+              <option value="price-asc">價格：由低到高</option>
+              <option value="price-desc">價格：由高到低</option>
+              <option value="stock-desc">庫存：由多到少</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Bundle Highlight Banner -->
+    <section class="section bundle-section" id="bundle">
+      <div class="container">
+        <div class="bundle-card">
+          <div class="bundle-media">
+            <img src="assets/images/product-collection.jpg" alt="5色全套收藏組" />
+            <span class="bundle-tag">最超值包色方案</span>
+          </div>
+          <div class="bundle-content">
+            <span class="section-kicker">COLLECTOR SET</span>
+            <h2>選擇困難？直接打包 5 色全套收藏組！</h2>
+            <p>一次集齊「深海藍、絲綢銀、冰川藍」3 款白色扣環鑰匙圈 ＋「陽光黃、珊瑚紅」2 款銀絲手機吊繩，無論自己每天換色搭配，或與好友、情侶一起分送都超划算。</p>
+            <ul class="bundle-list">
+              <li>✓ 包含全系列 5 款實拍商品各 1 入</li>
+              <li>✓ 自動套用多件優惠＋再享免運資格</li>
+              <li>✓ 限量加贈防塵小束口袋，送禮更有質感</li>
+            </ul>
+            <div class="bundle-price-row">
+              <div class="bundle-price">
+                <span class="price-current" id="bundlePriceDisplay">NT$ 599</span>
+                <span class="price-original" id="bundleOriginalDisplay">原價 NT$ 745</span>
+                <span class="save-badge">現省 NT$ 146</span>
+              </div>
+              <button type="button" class="btn btn-primary btn-lg" id="addBundleBtn">一鍵加入 5 色全套組</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features & Craftsmanship -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-center-head">
+          <span class="section-kicker">CRAFT & DETAILS</span>
+          <h2 class="section-title">為什麼大家都愛不釋手？</h2>
+          <p class="section-subtitle">每一隻小鯊魚都經過高精度 3D 列印與人工品檢組裝，兼顧可愛外型與耐用度。</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-num">01</div>
+            <h3>三段式靈活關節</h3>
+            <p>一體成形無須黏合，魚頭、中段與尾鰭能順暢左右擺動，拿在手上把玩超級舒壓解悶。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num">02</div>
+            <h3>兩種實用五金配件</h3>
+            <p>「白色旋轉扣環」單手即可按壓快拆，適合鑰匙與背包；「銀絲編織吊繩」輕盈細緻，完美適配手機殼與相機。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num">03</div>
+            <h3>環保植物性 PLA</h3>
+            <p>採用玉米澱粉提煉之環保 PLA 線材列印，質地輕盈、色澤飽滿無異味，長久陪伴不褪色。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num">04</div>
+            <h3>手工品檢安心出貨</h3>
+            <p>每件商品出貨前皆逐一確認關節流暢度與扣環彈性，並以防撞氣泡袋妥善保護。</p>
+          </article>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="compare-box">
+          <h3>款式挑選指南：扣環款 vs. 吊繩款</h3>
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>比較項目</th>
+                  <th>🔑 白色旋轉扣環款</th>
+                  <th>📱 銀絲編織吊繩款</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>對應顏色</td>
+                  <td>深海藍、絲綢銀、冰川藍</td>
+                  <td>陽光黃、珊瑚紅</td>
+                </tr>
+                <tr>
+                  <td>配件材質</td>
+                  <td>霧面白色快拆扣環＋雙圈連結環</td>
+                  <td>高韌性銀絲編織掛繩＋金屬龍蝦扣</td>
+                </tr>
+                <tr>
+                  <td>推薦搭配</td>
+                  <td>汽機車鑰匙、後背包拉鍊、AirPods 保護套</td>
+                  <td>手機殼吊飾孔、證件套、相機、隨身碟</td>
+                </tr>
+                <tr>
+                  <td>單品售價</td>
+                  <td>NT$ 149 – 169</td>
+                  <td>NT$ 139</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-center-head">
+          <span class="section-kicker">CUSTOMER REVIEWS</span>
+          <h2 class="section-title">買家真實好評</h2>
+          <p class="section-subtitle">平均滿意度 4.9 / 5.0 顆星，超過百位買家回購包色！</p>
+        </div>
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-center-head">
+          <span class="section-kicker">FAQ</span>
+          <h2 class="section-title">常見問題與購買須知</h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MERCHANT ADMIN VIEW ==================== -->
+  <main id="adminView" class="admin-view hidden" aria-label="賣家營運管理後台">
+    <div class="container">
+      <div class="admin-header-banner">
+        <div>
+          <span class="admin-badge">MERCHANT CONSOLE</span>
+          <h1>賣家營運管理後台</h1>
+          <p>即時管理您的 5 款商品售價與庫存、處理顧客訂單、匯出 Excel 報表與設定促銷折扣碼。</p>
+        </div>
+        <div class="admin-header-actions">
+          <button type="button" class="btn btn-outline" id="exportBackupBtn">匯出完整資料備份 (JSON)</button>
+          <label class="btn btn-outline file-btn">
+            還原備份
+            <input type="file" id="importBackupInput" accept="application/json" hidden />
+          </label>
+          <button type="button" class="btn btn-primary" id="backToStoreBtn">返回前台商店</button>
+        </div>
+      </div>
+
+      <!-- Admin KPI Cards -->
+      <div class="kpi-grid" id="adminKpiGrid"></div>
+
+      <!-- Admin Navigation Tabs -->
+      <div class="admin-tabs" role="tablist">
+        <button type="button" class="admin-tab active" data-tab="orders">📦 訂單管理 <span class="tab-count" id="tabOrdersCount">0</span></button>
+        <button type="button" class="admin-tab" data-tab="products">🏷️ 商品與庫存管理 <span class="tab-count" id="tabProductsCount">5</span></button>
+        <button type="button" class="admin-tab" data-tab="marketing">🎟️ 優惠碼與商店設定</button>
+      </div>
+
+      <!-- Tab: Orders -->
+      <section class="admin-panel" id="adminTab-orders">
+        <div class="panel-toolbar">
+          <div class="panel-toolbar-left">
+            <select id="adminOrderStatusFilter" aria-label="依訂單狀態篩選">
+              <option value="all">全部狀態</option>
+              <option value="待確認">待確認</option>
+              <option value="備貨中">備貨中</option>
+              <option value="已出貨">已出貨</option>
+              <option value="已完成">已完成</option>
+              <option value="已取消">已取消</option>
+            </select>
+            <input type="search" id="adminOrderSearch" placeholder="搜尋訂單編號、收件人、電話..." />
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="exportOrdersCsvBtn">⬇ 匯出訂單報表 (CSV)</button>
+        </div>
+        <div class="table-scroll">
+          <table class="admin-table" id="adminOrdersTable">
+            <thead>
+              <tr>
+                <th>訂單編號 / 時間</th>
+                <th>顧客與配送資訊</th>
+                <th>訂購內容</th>
+                <th>金額</th>
+                <th>物流編號</th>
+                <th>訂單狀態</th>
+              </tr>
+            </thead>
+            <tbody id="adminOrdersBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tab: Products -->
+      <section class="admin-panel hidden" id="adminTab-products">
+        <div class="panel-toolbar">
+          <div class="panel-toolbar-left">
+            <h3>商品目錄與即時庫存</h3>
+            <span class="muted-note">修改會立即同步至前台商店</span>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="openAddProductBtn">＋ 新增商品</button>
+        </div>
+        <div class="table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>商品</th>
+                <th>分類 / 配件</th>
+                <th>售價 / 原價</th>
+                <th>即時庫存</th>
+                <th>上架狀態</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="adminProductsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tab: Marketing & Settings -->
+      <section class="admin-panel hidden" id="adminTab-marketing">
+        <div class="settings-grid">
+          <div class="settings-card">
+            <h3>🏪 商店基本與運費設定</h3>
+            <form id="storeSettingsForm" class="stack-form">
+              <div class="form-group">
+                <label for="setStoreName">商店名稱</label>
+                <input type="text" id="setStoreName" required />
+              </div>
+              <div class="form-group">
+                <label for="setAnnouncement">頂部跑馬燈公告</label>
+                <input type="text" id="setAnnouncement" required />
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="setFreeShipThreshold">免運門檻 (NT$)</label>
+                  <input type="number" id="setFreeShipThreshold" min="0" required />
+                </div>
+                <div class="form-group">
+                  <label for="setMultiBuyDiscount">任選 3 件現折 (NT$)</label>
+                  <input type="number" id="setMultiBuyDiscount" min="0" required />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="setContactEmail">客服信箱</label>
+                  <input type="email" id="setContactEmail" required />
+                </div>
+                <div class="form-group">
+                  <label for="setContactLine">官方 LINE ID</label>
+                  <input type="text" id="setContactLine" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="setBankInfo">銀行轉帳匯款資訊（結帳頁顯示）</label>
+                <input type="text" id="setBankInfo" />
+              </div>
+              <div class="form-actions-inline">
+                <button type="submit" class="btn btn-primary">儲存商店設定</button>
+                <button type="button" class="btn btn-ghost danger-text" id="resetDemoDataBtn">重設為預設資料</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="settings-card">
+            <h3>🎟️ 促銷折扣碼管理</h3>
+            <form id="addCouponForm" class="coupon-add-form">
+              <input type="text" id="newCouponCode" placeholder="折扣碼（如 VIP50）" required />
+              <select id="newCouponType">
+                <option value="fixed">折抵金額 (NT$)</option>
+                <option value="percent">折扣比例 (%)</option>
+              </select>
+              <input type="number" id="newCouponValue" placeholder="數值" min="1" required />
+              <input type="number" id="newCouponMin" placeholder="低消(NT$)" min="0" value="0" required />
+              <button type="submit" class="btn btn-primary btn-sm">新增</button>
+            </form>
+            <div class="coupon-list" id="adminCouponList"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong id="footerBrandName">FINLAB 鰭感造物</strong>
+        <p>專注於 3D 列印原創療癒小物，每一件商品皆為台灣現貨實拍、手工組裝與品檢，讓日常生活多一份微笑。</p>
+      </div>
+      <div>
+        <h4>購物指南</h4>
+        <ul>
+          <li><a href="#products">精選 5 款商品</a></li>
+          <li><a href="#bundle">5 色全套優惠組</a></li>
+          <li><a href="#faq">運送與退換貨說明</a></li>
+          <li><button type="button" class="footer-link-btn" id="footerTrackBtn">訂單狀態查詢</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>聯絡客服</h4>
+        <ul class="contact-list">
+          <li>客服信箱：<span id="footerEmail">service@finlab-shop.tw</span></li>
+          <li>官方 LINE：<span id="footerLine">@finlab_tw</span></li>
+          <li>服務時間：週一至週五 10:00 – 19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="footerYear">2026</span> <span id="footerCopyBrand">FINLAB 鰭感造物</span>. All rights reserved.</p>
+      <p>支援 7-11 / 全家取貨・LINE Pay・信用卡・銀行轉帳</p>
+    </div>
+  </footer>
+
+  <!-- ==================== SLIDE-OVER CART DRAWER ==================== -->
+  <div class="drawer-backdrop hidden" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="購物車">
+    <div class="drawer-header">
+      <h2>我的購物車 <span id="cartDrawerCount">(0)</span></h2>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="關閉購物車">&times;</button>
+    </div>
+
+    <!-- Free shipping progress -->
+    <div class="shipping-progress" id="shippingProgressBox">
+      <div class="shipping-progress-text" id="shippingProgressText"></div>
+      <div class="progress-track">
+        <div class="progress-fill" id="shippingProgressFill" style="width:0%"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer" id="cartFooter">
+      <div class="coupon-box">
+        <input type="text" id="cartCouponInput" placeholder="輸入折扣碼（例：WELCOME30）" />
+        <button type="button" class="btn btn-outline btn-sm" id="applyCouponBtn">套用</button>
+      </div>
+      <div id="appliedCouponRow" class="applied-coupon hidden"></div>
+
+      <div class="cart-summary-lines">
+        <div class="summary-line"><span>商品小計</span><span id="cartSubtotal">NT$ 0</span></div>
+        <div class="summary-line discount-line hidden" id="cartMultiBuyRow"><span>滿 3 件多件優惠</span><span id="cartMultiBuyDiscount">-NT$ 0</span></div>
+        <div class="summary-line discount-line hidden" id="cartCouponDiscountRow"><span>折扣碼折抵</span><span id="cartCouponDiscount">-NT$ 0</span></div>
+        <div class="summary-line total-line"><span>預估總計（不含運費）</span><strong id="cartTotal">NT$ 0</strong></div>
+      </div>
+      <button type="button" class="btn btn-primary btn-block btn-lg" id="proceedCheckoutBtn">前往結帳</button>
+    </div>
+  </aside>
+
+  <!-- ==================== PRODUCT DETAIL MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="productModalBackdrop">
+    <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <button type="button" class="modal-close" data-close-modal="productModalBackdrop" aria-label="關閉">&times;</button>
+      <div class="product-modal-grid" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- ==================== CHECKOUT MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="checkoutModalBackdrop">
+    <div class="modal modal-xl" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button type="button" class="modal-close" data-close-modal="checkoutModalBackdrop" aria-label="關閉">&times;</button>
+      <div id="checkoutStepForm">
+        <div class="modal-head">
+          <span class="section-kicker">SECURE CHECKOUT</span>
+          <h2 id="checkoutTitle">填寫收件與付款資訊</h2>
+        </div>
+        <form id="checkoutForm" class="checkout-grid">
+          <div class="checkout-fields">
+            <div class="checkout-block">
+              <h3>1. 訂購人資料</h3>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="chkName">收件人姓名 *</label>
+                  <input type="text" id="chkName" placeholder="請輸入真實姓名" required />
+                </div>
+                <div class="form-group">
+                  <label for="chkPhone">手機號碼 *</label>
+                  <input type="tel" id="chkPhone" placeholder="0912-345-678" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="chkEmail">電子信箱（寄送訂單通知）*</label>
+                <input type="email" id="chkEmail" placeholder="name@example.com" required />
+              </div>
+            </div>
+
+            <div class="checkout-block">
+              <h3>2. 配送方式</h3>
+              <div class="radio-cards" id="shippingMethodGroup">
+                <label class="radio-card active">
+                  <input type="radio" name="shippingMethod" value="711" data-fee="60" checked />
+                  <div>
+                    <strong>7-11 超商取貨</strong>
+                    <small>約 2-3 個工作天送達門市</small>
+                  </div>
+                  <span class="radio-price" data-base-fee="60">NT$ 60</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="shippingMethod" value="familymart" data-fee="60" />
+                  <div>
+                    <strong>全家便利商店取貨</strong>
+                    <small>約 2-3 個工作天送達門市</small>
+                  </div>
+                  <span class="radio-price" data-base-fee="60">NT$ 60</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="shippingMethod" value="home" data-fee="100" />
+                  <div>
+                    <strong>黑貓宅配到府</strong>
+                    <small>出貨後隔日送達</small>
+                  </div>
+                  <span class="radio-price" data-base-fee="100">NT$ 100</span>
+                </label>
+              </div>
+              <div class="form-group" style="margin-top:12px;">
+                <label for="chkAddress" id="chkAddressLabel">取貨門市名稱 / 店號 *</label>
+                <input type="text" id="chkAddress" placeholder="例如：7-11 敦南門市（或填入完整收件地址）" required />
+              </div>
+            </div>
+
+            <div class="checkout-block">
+              <h3>3. 付款方式</h3>
+              <div class="radio-cards compact" id="paymentMethodGroup">
+                <label class="radio-card active">
+                  <input type="radio" name="paymentMethod" value="LINE Pay" checked />
+                  <div><strong>LINE Pay</strong><small>快速行動支付</small></div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="paymentMethod" value="信用卡一次付清" />
+                  <div><strong>信用卡一次付清</strong><small>VISA / Master / JCB</small></div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="paymentMethod" value="銀行轉帳 / ATM" />
+                  <div><strong>銀行轉帳 / ATM</strong><small>下單後提供匯款帳號</small></div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="paymentMethod" value="超商取貨付款" />
+                  <div><strong>取貨付款</strong><small>到店領貨時支付現金</small></div>
+                </label>
+              </div>
+              <div class="bank-notice hidden" id="checkoutBankNotice"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="chkNote">訂單備註（選填）</label>
+              <textarea id="chkNote" rows="2" placeholder="例如：需要送禮小卡、指定收件時段..."></textarea>
+            </div>
+          </div>
+
+          <div class="checkout-summary-box">
+            <h3>訂單明細</h3>
+            <div class="checkout-items" id="checkoutItemsList"></div>
+            <div class="cart-summary-lines" id="checkoutTotalsBox"></div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg">確認送出訂單</button>
+            <p class="checkout-safe-note">🔒 訂單成立後可立即使用訂單編號查詢出貨進度</p>
+          </div>
+        </form>
+      </div>
+
+      <!-- Order Success Confirmation -->
+      <div id="checkoutSuccessView" class="checkout-success hidden"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ORDER LOOKUP MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="trackModalBackdrop">
+    <div class="modal modal-md" role="dialog" aria-modal="true" aria-labelledby="trackTitle">
+      <button type="button" class="modal-close" data-close-modal="trackModalBackdrop" aria-label="關閉">&times;</button>
+      <div class="modal-head">
+        <span class="section-kicker">ORDER TRACKING</span>
+        <h2 id="trackTitle">查詢訂單進度</h2>
+        <p class="muted-note">輸入您的訂單編號（例如 FL2026...）或訂購手機號碼即可查詢。</p>
+      </div>
+      <form id="trackOrderForm" class="track-form">
+        <input type="text" id="trackQueryInput" placeholder="輸入訂單編號或手機號碼" required />
+        <button type="submit" class="btn btn-primary">查詢</button>
+      </form>
+      <div id="trackOrderResult" class="track-result"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ADMIN ADD/EDIT PRODUCT MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="editProductModalBackdrop">
+    <div class="modal modal-md" role="dialog" aria-modal="true" aria-labelledby="editProductModalTitle">
+      <button type="button" class="modal-close" data-close-modal="editProductModalBackdrop" aria-label="關閉">&times;</button>
+      <div class="modal-head">
+        <h2 id="editProductModalTitle">編輯商品</h2>
+      </div>
+      <form id="editProductForm" class="stack-form">
+        <input type="hidden" id="editProdId" />
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="editProdName">商品名稱 *</label>
+            <input type="text" id="editProdName" required />
+          </div>
+          <div class="form-group">
+            <label for="editProdSku">商品編號 (SKU) *</label>
+            <input type="text" id="editProdSku" required />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="editProdCategory">商品分類 *</label>
+            <select id="editProdCategory">
+              <option value="keychain">白色扣環鑰匙圈</option>
+              <option value="strap">銀絲手機吊繩</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="editProdAttachment">配件說明 *</label>
+            <input type="text" id="editProdAttachment" placeholder="例如：白色旋轉扣環" required />
+          </div>
+        </div>
+        <div class="form-row-3">
+          <div class="form-group">
+            <label for="editProdPrice">售價 (NT$) *</label>
+            <input type="number" id="editProdPrice" min="1" required />
+          </div>
+          <div class="form-group">
+            <label for="editProdOriginalPrice">原價 (NT$)</label>
+            <input type="number" id="editProdOriginalPrice" min="0" />
+          </div>
+          <div class="form-group">
+            <label for="editProdStock">庫存數量 *</label>
+            <input type="number" id="editProdStock" min="0" required />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="editProdColorName">顏色名稱</label>
+            <input type="text" id="editProdColorName" placeholder="例如：深海藍" required />
+          </div>
+          <div class="form-group">
+            <label for="editProdColorHex">色票代碼</label>
+            <div class="color-picker-row">
+              <input type="color" id="editProdColorHex" value="#0066CC" />
+              <input type="text" id="editProdBadge" placeholder="角標文字（例：熱銷推薦）" />
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="editProdImage">商品圖片路徑或上傳新圖</label>
+          <div class="image-upload-row">
+            <input type="text" id="editProdImage" placeholder="assets/images/product-blue.jpg" required />
+            <label class="btn btn-outline btn-sm file-btn">
+              上傳圖片
+              <input type="file" id="editProdImageFile" accept="image/*" hidden />
+            </label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="editProdDesc">商品介紹 *</label>
+          <textarea id="editProdDesc" rows="3" required></textarea>
+        </div>
+        <div class="form-actions-inline">
+          <button type="submit" class="btn btn-primary">儲存商品</button>
+          <button type="button" class="btn btn-outline" data-close-modal="editProductModalBackdrop">取消</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scripts (Classic script tags so file:// and http:// both work seamlessly) -->
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
